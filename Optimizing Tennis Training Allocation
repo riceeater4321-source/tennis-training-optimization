@@ -1,0 +1,22 @@
+Optimizing Tennis Training Allocation
+Independent research project - an n=1 applied optimization study on how to allocate limited weekly training time to maximize tennis performance.
+
+Research question:Given a fixed number of weekly training hours, how should a competitive junior player allocate time across practice types (serve practice, fitness training, general drilling) to maximize match performance while managing fatigue?
+
+Objectives:
+Log training inputs and performance outputs daily for 8+ weeks, spanning both a varsity-season block and an off-season block.
+Identify which performance outputs (win %, first-serve %, unforced errors, fatigue) are most strongly associated with which training inputs.
+Build a simple weighted allocation model that recommends a training-time split based on those relationships.
+Test the recommended allocation in a following block and compare results against the earlier baseline.
+Document method, results, and limitations.
+
+Method:
+Data collection: tennis_training_log.xlsx - a daily log (hours slept, practice/fitness/serve-practice minutes, match results, first-serve %, unforced errors, fatigue 1-5, accuracy %), auto-aggregated into a weekly summary sheet.
+Analysis: analyze_training.py - correlation matrix, simple linear regressions, and scatter plots relating weekly training inputs to weekly outputs.
+Design: single-subject (n=1) repeated-measures design, comparing training blocks rather than comparing against other players.
+
+Limitations:
+n=1: results describe this player's response to training, not tennis players generally.
+No control group or randomization - training load varies for real-world reasons (school schedule, weather, opponent quality) that aren't fully controlled for.
+Self-reported measures (fatigue, accuracy %) are subjective.
+Correlation, not causation -  regressions here are descriptive/exploratory, not confirmatory.
