@@ -1,0 +1,19 @@
+Findings (Preliminary)
+
+Based on 67 logged days (Nov 3, 2025 – present), aggregated into 26 weeks; 53 of those days include match data. This section will be updated as more weeks are logged.
+
+What the data shows so far:
+
+1. Practice volume is associated with lower reported fatigue (r = −0.48, R² = 0.23) Weeks with more total practice hours tend to show lower self-reported fatigue, not higher. This is the strongest relationship in the dataset so far. Possible explanations worth considering rather than assuming: heavier practice weeks may coincide with lighter school weeks (less overall load), or this could reflect a training-adaptation effect where more conditioned weeks feel less taxing. The data alone can't distinguish between these — this is a candidate for closer tracking (e.g. logging school workload as an additional variable) rather than a settled conclusion.
+2. Practice volume is weakly associated with higher first-serve % (r = +0.37, R² = 0.14) A modest positive relationship — more practice hours in a week loosely track with better first-serve accuracy that week. R² of 0.14 means practice volume alone explains a minority of the week-to-week variation, so this is suggestive, not conclusive.
+3. Sleep is associated with lower fatigue (r = −0.43) More expected, and a useful sanity check that the logging is capturing real signal — this is the kind of relationship you'd want to see before trusting the less-intuitive findings above.
+
+A key limitation to name directly:
+
+Total Fitness (hrs) and Total Serve Practice (hrs) are perfectly collinear in this dataset (r = 1.0) — they've moved in a fixed ratio every week logged so far. This means the current data cannot separate "fitness training helped" from "serve practice helped"; statistically, they behave as one variable. Any conclusion involving either input individually should be flagged as unresolved until future weeks include some independent variation between the two (e.g. a week with extra fitness training but flat serve practice, or vice versa).
+
+Other limitations:
+n = 1: findings describe this player's response to training, not a generalizable claim about tennis players.
+Correlational, not causal: nothing here establishes that more practice causes lower fatigue — only that they moved together.
+Sparse early data: Unforced Errors was not logged for the first several weeks (Nov–Dec), so early-season data is thinner for that output specifically.
+Self-reported measures: fatigue (1–5) and accuracy % are subjective self-ratings, not objectively measured.
